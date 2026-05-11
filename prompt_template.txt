@@ -1,0 +1,6 @@
+Generate diverse synthetic training data for machine learning tasks.
+Include:
+- realistic samples
+- balanced labels
+- high diversity
+- scalable generation
